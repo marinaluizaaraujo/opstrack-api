@@ -5,7 +5,7 @@ app = Flask (__name__)
 # Teste de diff :)
 @app.route('/status')
 def status():
-    return {'servico': 'OpsTrack API', 'status': 'online'}
+    return {'servico': 'OpsTrack API', 'status': 'active'}
 
 @app.route('/tickets')
 def tickets():
